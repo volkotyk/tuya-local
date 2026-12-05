@@ -9,6 +9,9 @@ products:
   - id: p4ggwwivvdtrofzr
     manufacturer: Martin Jerry
     model: US-SD-TC01
+  - id: rrtvqhjrda5d39gf
+    manufacturer: Geeni
+    model: WW113
 entities:
   - entity: light
     dps:
